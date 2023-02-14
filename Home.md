@@ -1,3 +1,11 @@
 Welcome to the loebsindeling wiki!
 
+
+Hvordan ting gøres i kode
+
 [Hvordan både data tilføjse til boat objekter](https://github.com/websejler/loebsindeling/wiki/Hvordan-b%C3%A5d-data-tilf%C3%B8jse-til-boat-objekter)
+
+
+Sorrterings algoritmer
+
+[dh 2022 sortering](https://github.com/websejler/loebsindeling/wiki/dh-2022-sortering)
