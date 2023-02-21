@@ -9,3 +9,6 @@ Hvordan ting gøres i kode
 Sorrterings algoritmer
 
 [dh 2022 sortering](https://github.com/websejler/loebsindeling/wiki/dh-2022-sortering)
+
+
+Grupperings algoritmer
