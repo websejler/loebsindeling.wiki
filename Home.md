@@ -3,7 +3,7 @@ Welcome to the loebsindeling wiki!
 
 Hvordan ting gøres i kode
 
-[Hvordan både data tilføjse til boat objekter](https://github.com/websejler/loebsindeling/wiki/Hvordan-b%C3%A5de-data-tilf%C3%B8jse-til-boat-objekter)
+[Hvordan både data tilføjse til boat objekter (Ikke opdateret)](https://github.com/websejler/loebsindeling/wiki/Hvordan-b%C3%A5de-data-tilf%C3%B8jse-til-boat-objekter)
 
 
 Sorrterings algoritmer
