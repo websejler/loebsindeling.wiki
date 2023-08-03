@@ -8,7 +8,7 @@ Sorrterings algoritmer
 
 Grupperings algoritmer
 
-[ScoreStepGruppering](https://github.com/websejler/loebsindeling/wiki/JST-gruppering)
+[ScoreStepGruppering](https://github.com/websejler/loebsindeling/wiki/ScoreStepGruppering)
 
 [Flyve Grupper](https://github.com/websejler/loebsindeling/wiki/Flyve-Grupper)
 
