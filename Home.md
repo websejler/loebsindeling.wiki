@@ -12,6 +12,8 @@ Grupperings algoritmer
 
 [Flyve Grupper](https://github.com/websejler/loebsindeling/wiki/Flyve-Grupper)
 
+[Grafgruppering](https://github.com/websejler/loebsindeling/wiki/Grafgruppering)
+
 
 Andet
 
