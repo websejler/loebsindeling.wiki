@@ -11,13 +11,13 @@ Bådene bliver derefter grupperet efter følgende algoritme:
 
 ``` C#
 i = 1
-step = min_score + Delta_Løb
-foreach( boat in boatList)
+current = min_score + Delta_Løb
+foreach( boat in boatList )
    {
       boat.GroupeId = i
       if(boat.score > current)
       {
-         current += step
+         current += Delta_Løb
          i++
       }
    }
