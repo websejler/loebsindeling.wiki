@@ -2,7 +2,7 @@ Welcome to the loebsindeling wiki!
 
 Sorrterings algoritmer
 
-[TA sortering](https://github.com/websejler/loebsindeling/wiki/dh-2022-sortering)
+[TA sortering](https://github.com/websejler/loebsindeling/wiki/TA-sortering)
 
 [DH CDL](https://github.com/websejler/loebsindeling/wiki/DH-CDL)
 
