@@ -1,4 +1,3 @@
-## Grafgruppering
 Grafgruppering er et forsøg på at gøre løbsindelingen mere grafisk og interaktiv. 
 
 ### Punktdiagram/Scatterplot
